@@ -63,7 +63,7 @@ npm run install:all
 npm run dev
 ```
 - **Frontend (Vite + React)**: [http://localhost:5173](http://localhost:5173)
-- **Backend (Express.js API)**: [http://localhost:3000](http://localhost:3000) (proxied automatically via `/api` from Vite)
+- **Backend (Express.js API)**: [http://localhost:5000](http://localhost:5000) (proxied automatically via `/api` from Vite)
 
 ### 3. Run Separately
 ```bash
