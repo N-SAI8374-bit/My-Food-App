@@ -1,17 +1,18 @@
 {
   "name": "flavorcraft-food-app",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
+  "description": "FlavorFleet full-stack food delivery app with Vite + React frontend and Node.js + Express.js backend",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "next lint"
+    "dev": "concurrently -n BACKEND,FRONTEND -c cyan,green \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend run start",
+    "lint": "npm --prefix frontend run lint",
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install"
   },
-  "dependencies": {
-    "mysql2": "^3.24.6",
-    "next": "^14.2.15",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+  "devDependencies": {
+    "concurrently": "^9.1.2"
   }
 }
